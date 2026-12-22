@@ -1,0 +1,398 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Vammaravilli Himabindu - Computer Science Student and Aspiring AI/ML Developer. Explore my projects, skills and interests.">
+
+    <meta name="author" content="Vammaravilli Himabindu">
+
+    <title>Himabindu Vammaravilli | Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <script>
+        try {
+            const savedTheme = localStorage.getItem("portfolio-theme");
+            const preferredDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+            document.documentElement.dataset.theme =
+                savedTheme || (preferredDark ? "dark" : "light");
+        } catch (error) {
+            document.documentElement.dataset.theme = "light";
+        }
+    </script>
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <a href="#home" class="logo" aria-label="Go to homepage">
+            HB<span>.</span>
+        </a>
+
+        <button class="menu-toggle"
+                aria-label="Open navigation"
+                aria-expanded="false"
+                aria-controls="nav-links">
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+
+            <button class="theme-toggle" id="theme-toggle"
+                    aria-label="Switch to dark theme"
+                    type="button">
+                <span class="theme-label">Dark mode</span>
+                <span class="theme-symbol" aria-hidden="true">◐</span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero section-padding" id="home">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">
+                    COMPUTER SCIENCE STUDENT
+                    <span class="eyebrow-line"></span>
+                    PORTFOLIO / 2026
+                </p>
+
+                <h1>
+                    Vammaravilli
+                    <span>Himabindu.</span>
+                </h1>
+
+                <p class="hero-role">
+                    Aspiring AI/ML Developer
+                    <span class="role-divider">/</span>
+                    Software Enthusiast
+                </p>
+
+                <p class="hero-description">
+                    Exploring the intersection of code, creativity and
+                    intelligent technology. Learning, building and
+                    creating solutions for real-world challenges.
+                </p>
+
+                <a href="#projects" class="text-link">
+                    Explore my work
+                    <span aria-hidden="true">↗</span>
+                </a>
+
+            </div>
+
+            <div class="hero-image-wrapper">
+                <img
+                    src="photo.jpg"
+                    alt="Portrait of Vammaravilli Himabindu"
+                    class="hero-image"
+                >
+
+                <p class="image-caption">
+                    A little about me, a lot about technology.
+                </p>
+            </div>
+
+            <div class="hero-bottom">
+                <span>JAVA / AI / WEB DEVELOPMENT</span>
+                <a href="#about">SCROLL TO EXPLORE ↓</a>
+            </div>
+
+        </section>
+
+        <!-- About Section -->
+        <section class="about section-padding reveal" id="about">
+
+            <div class="section-heading">
+                <span class="section-number">01 / ABOUT</span>
+                <h2>A curious mind, <br>building for tomorrow.</h2>
+            </div>
+
+            <div class="about-content">
+
+                <p class="about-intro">
+                    Hello! I'm Himabindu, a computer science student
+                    with a genuine interest in technology and
+                    continuous learning.
+                </p>
+
+                <div class="about-details">
+                    <p>
+                        I enjoy exploring programming languages,
+                        understanding how software works and
+                        discovering how artificial intelligence can
+                        solve everyday problems.
+                    </p>
+
+                    <p>
+                        My current learning journey revolves around
+                        Java, Python, AI/ML, frontend development
+                        and database management.
+                    </p>
+
+                    <p>
+                        Through academic projects and practical
+                        experiments, I aim to turn ideas into
+                        meaningful digital solutions.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="about-footer">
+                <span>INTERESTED IN</span>
+                <span>SOFTWARE DEVELOPMENT</span>
+                <span>ARTIFICIAL INTELLIGENCE</span>
+                <span>WEB TECHNOLOGIES</span>
+            </div>
+
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills section-padding reveal" id="skills">
+
+            <div class="section-heading">
+                <span class="section-number">02 / SKILLS</span>
+                <h2>Tools I use to <br>bring ideas to life.</h2>
+            </div>
+
+            <div class="skills-layout">
+
+                <div class="skill-group">
+                    <span class="skill-index">01</span>
+                    <div>
+                        <h3>Programming</h3>
+                        <p>Java</p>
+                        <p>Python</p>
+                    </div>
+                </div>
+
+                <div class="skill-group">
+                    <span class="skill-index">02</span>
+                    <div>
+                        <h3>Web Development</h3>
+                        <p>HTML</p>
+                        <p>CSS</p>
+                        <p>JavaScript</p>
+                    </div>
+                </div>
+
+                <div class="skill-group">
+                    <span class="skill-index">03</span>
+                    <div>
+                        <h3>Database</h3>
+                        <p>MySQL</p>
+                    </div>
+                </div>
+
+                <div class="skill-group">
+                    <span class="skill-index">04</span>
+                    <div>
+                        <h3>Developer Tools</h3>
+                        <p>Git</p>
+                        <p>GitHub</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects section-padding reveal" id="projects">
+
+            <div class="section-heading">
+                <span class="section-number">03 / SELECTED WORK</span>
+                <h2>Ideas into <br>digital experiences.</h2>
+            </div>
+
+            <p class="projects-intro">
+                A collection of academic projects and concepts
+                exploring technology, intelligence and innovation.
+            </p>
+
+            <div class="project-list">
+
+                <!-- Project 01 -->
+                <article class="project-item">
+
+                    <div class="project-number">PROJECT / 01</div>
+
+                    <div class="project-main">
+                        <h3>
+                            AI-Powered Email Threat Detection,
+                            Geolocation & Forensic Intelligence Platform
+                        </h3>
+
+                        <p>
+                            An academic project focused on identifying
+                            suspicious emails, detecting potential
+                            threats and supporting email-based
+                            forensic investigation.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>JAVA</span>
+                            <span>AI / ML</span>
+                            <span>CYBERSECURITY</span>
+                            <span>FORENSICS</span>
+                        </div>
+
+                        <a href="https://github.com/himabinduvamm21"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="project-link">
+                            View GitHub
+                            <span aria-hidden="true">↗</span>
+                        </a>
+                    </div>
+
+                </article>
+
+                <!-- Project 02 -->
+                <article class="project-item">
+
+                    <div class="project-number">PROJECT / 02</div>
+
+                    <div class="project-main">
+                        <h3>AI-Based Banking Fraud Detection</h3>
+
+                        <p>
+                            A project concept designed to identify
+                            unusual banking transactions using
+                            machine learning algorithms and
+                            transaction analysis.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>JAVA</span>
+                            <span>WEKA</span>
+                            <span>MYSQL</span>
+                            <span>MACHINE LEARNING</span>
+                        </div>
+
+                        <a href="https://github.com/himabinduvamm21"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="project-link">
+                            View GitHub
+                            <span aria-hidden="true">↗</span>
+                        </a>
+                    </div>
+
+                </article>
+
+                <!-- Project 03 -->
+                <article class="project-item">
+
+                    <div class="project-number">PROJECT / 03</div>
+
+                    <div class="project-main">
+                        <h3>
+                            RouteX – AI-Powered Dynamic
+                            Last-Mile Logistics
+                        </h3>
+
+                        <p>
+                            A logistics platform concept focused on
+                            optimizing delivery routes using
+                            simulated traffic, vehicle capacity
+                            and delivery priorities.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>PYTHON</span>
+                            <span>AI</span>
+                            <span>NETWORKX</span>
+                            <span>WEB DEVELOPMENT</span>
+                        </div>
+
+                        <a href="https://github.com/himabinduvamm21"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="project-link">
+                            View GitHub
+                            <span aria-hidden="true">↗</span>
+                        </a>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact section-padding reveal" id="contact">
+
+            <span class="section-number">04 / GET IN TOUCH</span>
+
+            <h2>
+                Let's create<br>
+                something <span>meaningful.</span>
+            </h2>
+
+            <p class="contact-description">
+                Interested in technology, collaboration or
+                exchanging ideas? Feel free to reach out.
+            </p>
+
+            <a href="mailto:himabinduvamm@gmail.com"
+               class="email-link">
+                himabinduvamm@gmail.com
+                <span aria-hidden="true">↗</span>
+            </a>
+
+            <div class="social-links">
+
+                <a href="https://www.linkedin.com/in/himabindu-vammaravilli-436992363"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    LinkedIn ↗
+                </a>
+
+                <a href="https://github.com/himabinduvamm21"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    GitHub ↗
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <a href="#home" class="footer-logo">HB.</a>
+
+        <p>Designed & developed by Himabindu.</p>
+
+        <a href="#home">BACK TO TOP ↑</a>
+
+    </footer>
+
+</body>
+</html>
